@@ -1,0 +1,44 @@
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #19382e;
+  background: #f4f8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #f4f8f5;
+}
+
+#root {
+  max-width: none;
+  text-align: left;
+  border: none;
+  display: block;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+button {
+  font-family: inherit;
+}
