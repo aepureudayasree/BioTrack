@@ -1,14 +1,15 @@
-
+﻿
 import { useEffect, useState } from "react";
 import {
   LayoutDashboard, Hospital, Recycle, Truck, QrCode,
   Package, BarChart3, Settings, Bell, Search,
-  Plus, Leaf, ShieldCheck, ArrowUpRight
+  Plus, Leaf, ShieldCheck, ArrowUpRight, ShoppingBag
 } from "lucide-react";
 import QRTracking from "./QRTracking";
 import MaterialRecovery from "./MaterialRecovery";
 import ProductPassport from "./ProductPassport";
 import Analytics from "./Analytics";
+import ReMarket from "./ReMarket";
 import "./App.css";
 
 const API = "http://localhost:5000/api/records";
@@ -21,7 +22,8 @@ const menu = [
   { name: "QR Tracking", icon: QrCode },
   { name: "Material Recovery", icon: Recycle },
   { name: "Product Passports", icon: Package },
-  { name: "Analytics", icon: BarChart3 }
+  { name: "Analytics", icon: BarChart3 },
+  { name: "ReMarket", icon: ShoppingBag }
 ];
 
 const materialOptions = [
@@ -155,7 +157,12 @@ if (active === "Product Passports") {
 if (active === "Analytics") {
   return <Analytics />;
 }
-    return <ComingSoon page={active} />;
+
+if (active === "ReMarket") {
+  return <ReMarket />;
+}
+
+return <ComingSoon page={active} />;
   };
 
   return (
@@ -213,7 +220,7 @@ if (active === "Analytics") {
           {loading ? <p>Loading BioTrack records...</p> : selectedPage()}
 
           <p className="footer-note">
-            BioTrack • Healthcare Material Recovery & Traceability Platform
+            BioTrack â€¢ Healthcare Material Recovery & Traceability Platform
           </p>
         </section>
       </main>
@@ -695,3 +702,5 @@ function Stat({ title, value, note, icon: Icon }) {
 }
 
 export default App;
+
+
