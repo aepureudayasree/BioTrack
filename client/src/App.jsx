@@ -1,4 +1,4 @@
-﻿
+
 import { useEffect, useState } from "react";
 import {
   LayoutDashboard, Hospital, Recycle, Truck, QrCode,
@@ -12,7 +12,7 @@ import Analytics from "./Analytics";
 import ReMarket from "./ReMarket";
 import "./App.css";
 
-const API = "http://localhost:5000/api/records";
+const API = `${import.meta.env.VITE_API_URL}/api/records`;
 
 const menu = [
   { name: "Dashboard", icon: LayoutDashboard },
@@ -220,7 +220,7 @@ return <ComingSoon page={active} />;
           {loading ? <p>Loading BioTrack records...</p> : selectedPage()}
 
           <p className="footer-note">
-            BioTrack â€¢ Healthcare Material Recovery & Traceability Platform
+            BioTrack • Healthcare Material Recovery & Traceability Platform
           </p>
         </section>
       </main>
@@ -702,5 +702,6 @@ function Stat({ title, value, note, icon: Icon }) {
 }
 
 export default App;
+
 
 

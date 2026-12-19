@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./Analytics.css";
 
-const API = "http://localhost:5000/api/records";
+const API = `${import.meta.env.VITE_API_URL}/api/records`;
 
 function Analytics() {
   const [records, setRecords] = useState([]);
@@ -239,3 +239,4 @@ function Analytics() {
 }
 
 export default Analytics;
+

@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./ProductPassport.css";
 
-const API = "http://localhost:5000/api/records";
+const API = `${import.meta.env.VITE_API_URL}/api/records`;
 
 function ProductPassport() {
   const [records, setRecords] = useState([]);
@@ -224,3 +224,4 @@ function ProductPassport() {
 }
 
 export default ProductPassport;
+
